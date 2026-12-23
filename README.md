@@ -18,7 +18,7 @@
       <br><br>
       silly &nbsp; idiots &nbsp; ♡
       <br><br>
-      fishy &nbsp; vyn &nbsp; shade &nbsp; nico &nbsp; mikyi &nbsp; khas &nbsp; mocha &nbsp; citron &nbsp; kuro &nbsp; izu &nbsp; kevi &nbsp; chii &nbsp; irene &nbsp; koma &nbsp; + &nbsp; oomfies
+      fishy &nbsp; vyn &nbsp; shade &nbsp; nico &nbsp; nashi &nbsp; mikyi &nbsp; khas &nbsp; mocha &nbsp; citron &nbsp; kuro &nbsp; izu &nbsp; kevi &nbsp; chii &nbsp; irene &nbsp; koma &nbsp; nezha &nbsp; + &nbsp; oomfies
     </small>
   </details>
 </div>
