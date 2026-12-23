@@ -11,10 +11,14 @@
 
 <div align="center">
   <details>
-    <summary>pt &nbsp; titles &nbsp; ♡</summary>
+    <summary>pt &nbsp; titles &nbsp; ♡ </summary>
     <br>
     <small>
-      pt-friendships pt-fashion pt-everypony jumino town marvelous town &nbsp; ♡
+      pt-friendships &nbsp; pt-fashion &nbsp; pt-everypony &nbsp; juminotown &nbsp; marvelous-pt &nbsp; music-town &nbsp; pt-heavyfictkin &nbsp; pt-fandoms 
+      <br><br>
+      silly &nbsp; idiots &nbsp; ♡
+      <br><br>
+      fishy &nbsp; vyn &nbsp; shade &nbsp; nico &nbsp; mikyi &nbsp; khas &nbsp; mocha &nbsp; citron &nbsp; kuro &nbsp; izu &nbsp; kevi &nbsp; chii &nbsp; irene &nbsp; koma &nbsp; + &nbsp; oomfies
     </small>
   </details>
 </div>
