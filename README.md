@@ -9,7 +9,17 @@
 
 &nbsp; &nbsp;
 
-&nbsp; &nbsp;
+<div align="center">
+  <details>
+    <summary>pt &nbsp; titles &nbsp; ♡</summary>
+    <br>
+    <small>
+      pt-friendships pt-fashion pt-everypony jumino town marvelous town &nbsp; ♡
+    </small>
+  </details>
+</div>
+
+ &nbsp; 
 
  <div align="center">
   <a href="https://pawtography.straw.page">
