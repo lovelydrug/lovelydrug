@@ -4,24 +4,9 @@
 
 ![](https://komarev.com/ghpvc/?username=lovelydrugname&label=U・ᴥ・U&color=B783AA)    <img src="https://cdn.phototourl.com/member/2026-10-28-06b77574-c1fa-46d6-814a-4c64e760d718.png" width="46">
 
-<img src="https://cdn.phototourl.com/member/2026-11-02-a4e3365c-0d12-453c-9755-7f45d8b1e3bd.png" width="100%"> 
-
- 
- 
- 
-
-
- 
 <div align="center">
-  <a href="https://pawtography.straw.page">
-    <img src="https://cdn.phototourl.com/member/2026-11-02-2c7e2f71-1783-482b-8a6b-f348e289d71e.png" width="49%"/>
-  </a>
-  <a href="https://hanqmin.atabook.org/">
-    <img src="https://cdn.phototourl.com/member/2026-11-02-44bc3221-149e-470e-9d32-c53c7ad9f6bd.png" width="49%" style="margin-left: 10 px;" />
-  </a>
-</div>
+<img src="https://cdn.phototourl.com/anon/2026-12-23-0204e6d9-3e5a-4ec3-af42-b834994741be.png" width="100%"> 
 
-
-
-&nbsp; &nbsp;
- 
+ <a href="https://pawtography.straw.page">
+    <img src="https://cdn.phototourl.com/anon/2026-12-23-77aee1da-7a1d-42f8-bc0f-1f5e74e1e2f9.png" width="49%"/>
+  
