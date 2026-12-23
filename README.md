@@ -7,6 +7,18 @@
 <div align="center">
 <img src="https://cdn.phototourl.com/anon/2026-12-23-0204e6d9-3e5a-4ec3-af42-b834994741be.png" width="100%"> 
 
- <a href="https://pawtography.straw.page">
-    <img src="https://cdn.phototourl.com/member/2026-12-23-79046dcd-09ea-4766-8a6e-58cd51611c35.png" width="49%"/> <a href="https://hanqmin.atabook.org/">
-    <img src="https://cdn.phototourl.com/member/2026-12-23-e2cf7fb0-baea-4a33-bf39-d7893d9ba0c2.png" width="49%" 
+&nbsp; &nbsp;
+
+ <div align="center">
+  <a href="https://pawtography.straw.page">
+    <img src="https://cdn.phototourl.com/member/2026-12-23-7fde7b3d-af0c-46ea-bf7e-96841f3a615d.png" width="49%"/>
+  </a>
+
+
+  <a href="https://hanqmin.atabook.org/">
+    <img src="https://cdn.phototourl.com/member/2026-12-23-03fbcffc-f1a9-4cc0-80c5-e2b3ca38baba.png" width="40%" style="margin-left: 10 px;" />
+   <a href="https://guns.lol/hanqmin">
+    <img src="https://cdn.phototourl.com/member/2026-12-23-d2c14fa6-606d-47e7-94cd-91795c94da6e.png" width="40%"/>
+
+   
+    
