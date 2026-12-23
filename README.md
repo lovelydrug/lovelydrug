@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=lovelydrugname&label=U・ᴥ・U&color=B783AA)    <img src="https://cdn.phototourl.com/member/2026-10-28-06b77574-c1fa-46d6-814a-4c64e760d718.png" width="46">
+![](https://komarev.com/ghpvc/?username=lovelydrugname&label=U・ᴥ・U&color=B783AA)    <img src="https://cdn.phototourl.com/anon/2026-12-23-249b0882-3807-443c-9ddb-b25b9619f843.png" width="46">
 
 <div align="center">
 <img src="https://cdn.phototourl.com/anon/2026-12-23-0204e6d9-3e5a-4ec3-af42-b834994741be.png" width="100%"> 
